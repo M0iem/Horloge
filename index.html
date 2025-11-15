@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<title>Horloge SVG Avancée</title>
+</head>
+<body>
+
+<div class="clock-container" onclick="stopClock()">
+    <svg id="horloge" width="250" height="250" viewBox="-100 -100 200 200">
+        
+        <!-- Dégradé radial -->
+        <defs>
+            <radialGradient id="grad">
+                <stop offset="0%" stop-color="#e6ffe6"/>
+                <stop offset="100%" stop-color="#cdeccc"/>
+            </radialGradient>
+        </defs>
+
+        <!-- Fond -->
+        <circle r="90" fill="url(#grad)" stroke="none"></circle>
+
+        <!-- Anneau -->
+        <circle r="95" class="outer-ring"></circle>
+
+        <!-- Aiguille -->
+        <line y2="-60" class="aiguille"></line>
+
+        <!-- Centre -->
+        <circle r="10" class="center-dot"></circle>
+    </svg>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

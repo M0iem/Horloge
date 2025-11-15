@@ -1,0 +1,46 @@
+body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #d2e7d0, #ffffff);
+        font-family: Arial, sans-serif;
+    }
+
+    .clock-container {
+        padding: 30px;
+        border-radius: 30px;
+        backdrop-filter: blur(12px);
+        background: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .clock-container:hover {
+        transform: scale(1.03);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    }
+
+    svg {
+        stroke: #3d6e3b;
+        stroke-linecap: round;
+    }
+
+    .aiguille {
+        stroke-width: 5;
+        stroke: #325e32;
+        transition: transform 0.4s ease-out;
+    }
+
+    .outer-ring {
+        stroke: #5e9c5d;
+        stroke-width: 5;
+        fill: none;
+        filter: drop-shadow(0 0 4px #8dc78a);
+    }
+
+    .center-dot {
+        fill: #2d5b2d;
+        filter: drop-shadow(0 0 6px #6cc06a);
+    }
